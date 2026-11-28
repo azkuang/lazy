@@ -1,5 +1,17 @@
 return {
   {
+    "ellisonleao/gruvbox.nvim",
+    priority = 1000,
+    config = true,
+  },
+  {
+    "LazyVim/LazyVim",
+    opts = {
+      colorscheme = "gruvbox",
+    },
+  },
+  --[[
+  {
     "catppuccin/nvim",
     lazy = true,
     name = "catppuccin",
@@ -46,6 +58,8 @@ return {
       colorscheme = "catppuccin",
     },
   },
+  ]]
+  --
   --[[
   {
     "folke/tokyonight.nvim",
